@@ -31,12 +31,12 @@
 		<dc:title id="title">The Lady of the Barge</dc:title>
 		<meta property="file-as" refines="#title">Lady of the Barge, The</meta>
 		<dc:subject id="subject-1">Short stories, English</dc:subject>
-		<dc:subject id="subject-2">Magic--Fiction</dc:subject>
-		<dc:subject id="subject-3">Amulets--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85121854</meta>
+		<dc:subject id="subject-2">Magic--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008107174</meta>
+		<dc:subject id="subject-3">Amulets--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
